@@ -1,0 +1,25 @@
+{% extends "students/base.html" %}
+
+{% block title %}
+Home
+{% endblock %}
+
+{% block content %}
+
+<div class="card shadow p-5">
+
+<h2 class="text-primary">
+Welcome to Student Management System
+</h2>
+
+<p class="lead">
+Manage Students, Attendance, Marks and Results
+</p>
+
+<a href="{% url 'student_list' %}" class="btn btn-primary">
+View Students
+</a>
+
+</div>
+
+{% endblock %}

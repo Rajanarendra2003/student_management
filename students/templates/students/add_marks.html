@@ -1,0 +1,25 @@
+{% extends "students/base.html" %}
+
+{% block title %}Add Marks{% endblock %}
+
+{% block content %}
+
+<div class="card shadow p-4">
+
+<h3>Add Student Marks</h3>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button class="btn btn-success">
+        Save Marks
+    </button>
+
+</form>
+
+</div>
+
+{% endblock %}

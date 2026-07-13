@@ -1,0 +1,35 @@
+{% extends "students/base.html" %}
+
+{% block title %}Delete Marks{% endblock %}
+
+{% block content %}
+
+<div class="card p-4 shadow">
+
+<h3>Delete Marks</h3>
+
+<p>
+
+Are you sure you want to delete marks for
+
+<b>{{ marks.student.name }}</b>?
+
+</p>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<button class="btn btn-danger">
+Delete
+</button>
+
+<a href="{% url 'marks_list' %}" class="btn btn-secondary">
+Cancel
+</a>
+
+</form>
+
+</div>
+
+{% endblock %}

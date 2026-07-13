@@ -1,0 +1,88 @@
+{% extends "students/base.html" %}
+
+{% block title %}Result Card{% endblock %}
+
+{% block content %}
+
+<div class="card shadow p-4">
+
+<h2 class="text-center mb-4">
+Student Result Card
+</h2>
+
+<table class="table table-bordered">
+
+<tr>
+<th>Name</th>
+<td>{{ marks.student.name }}</td>
+</tr>
+
+<tr>
+<th>Roll Number</th>
+<td>{{ marks.student.roll_number }}</td>
+</tr>
+
+<tr>
+<th>Course</th>
+<td>{{ marks.student.course }}</td>
+</tr>
+
+<tr>
+<th>Year</th>
+<td>{{ marks.student.year }}</td>
+</tr>
+
+<tr>
+<th>Python</th>
+<td>{{ marks.python }}</td>
+</tr>
+
+<tr>
+<th>Java</th>
+<td>{{ marks.java }}</td>
+</tr>
+
+<tr>
+<th>DBMS</th>
+<td>{{ marks.dbms }}</td>
+</tr>
+
+<tr>
+<th>OS</th>
+<td>{{ marks.os }}</td>
+</tr>
+
+<tr>
+<th>CN</th>
+<td>{{ marks.cn }}</td>
+</tr>
+
+<tr class="table-success">
+<th>Total</th>
+<td>{{ marks.total }}</td>
+</tr>
+
+<tr class="table-info">
+<th>Percentage</th>
+<td>{{ marks.percentage }}%</td>
+</tr>
+
+<tr class="table-warning">
+<th>Grade</th>
+<td>{{ marks.grade }}</td>
+</tr>
+
+<tr class="table-primary">
+<th>Result</th>
+<td>{{ marks.result }}</td>
+</tr>
+
+</table>
+
+<a href="{% url 'marks_list' %}" class="btn btn-secondary">
+Back
+</a>
+
+</div>
+
+{% endblock %}
